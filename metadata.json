@@ -1,0 +1,6 @@
+{
+  "name": "DISHA — Disaster Intelligence, Surveillance & Humanitarian Action",
+  "description": "AI-powered emergency command-centre for satellite and drone damage assessment, GIS situational mapping, multi-agent disaster reasoning, formal government petitions, and resilience planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
